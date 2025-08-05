@@ -1,0 +1,97 @@
+\documentclass[ngerman]{article}
+\usepackage[a4paper]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{eurosym}
+
+
+\usepackage{advdate}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{tabularx}
+\usepackage{etoolbox}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{babel}
+
+\thispagestyle{empty}
+
+% Define colors
+\definecolor{linecolor}{HTML}{b2b2b2}
+
+% Miscellanous styling
+\setlength{\tabcolsep}{0em}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+
+% Links
+\usepackage{hyperref}
+\usepackage{url}
+
+% Table
+\usepackage{tabularx}
+
+% Commands
+\usepackage{etoolbox}
+
+% Line seperator
+\newcommand{\linesep}{\vspace{6pt} {\color{linecolor}\hrule} \vspace{6pt}}
+
+
+
+\begin{document}
+
+	\begin{minipage}[b]{0.4\textwidth}
+		An: \\
+		{\large \textbf{RECIPIENT}} \\
+		RECIPADDRESS
+	\end{minipage}
+	\begin{minipage}[b]{0.6\textwidth}
+		\hfill {\Huge Rechnung}
+
+		\linesep
+
+		{\large \textbf{Akademie Ewaldshof e. V.}} \\
+		Bahnhofstraße 31 \\
+		61194 Niddatal \\
+		\url{akademie@ewaldshof.de}
+		\linesep
+
+		{ \footnotesize
+			Referenz: REFERENZ \\
+			Datum: HEUTE \\
+			Fälligkeit: FÄLLIGKEITSDATUM
+		}
+	\end{minipage}
+
+	\vspace{1.5cm}
+    SUMMARY
+    \vspace{1cm}
+
+	\renewcommand{\arraystretch}{1.5}
+	\begin{tabularx}{\textwidth}{X r}
+		\textbf{Beschreibung} & \hspace{10pt} \textbf{Betrag} \\ \arrayrulecolor{linecolor}\hline
+		LINES \\
+		\hline
+		\textbf{Summe} & \textbf{TOTALAMOUNT}
+	\end{tabularx}
+
+
+
+\vfill		
+
+{\Huge Zahlungsinformation} \\
+\linesep
+\begin{tabularx}{\textwidth}{l l}
+Empfänger \, & Akademie Ewaldshof e.V. \\
+IBAN & DE83 5185 0079 0027 2111 51 \\
+BIC & HELADEF1FRI \\
+Betrag & TOTALAMOUNT \\
+Referenz & REFERENZ
+\end{tabularx}
+
+\vspace{1 cm}
+\linesep
+{\footnotesize \color{gray} Akademie Ewaldshof e. V. \hfill Bahnhofstraße 31, 61194 Niddatal \hfill akademie@ewaldshof.de}
+
+\end{document}
